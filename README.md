@@ -1,4 +1,4 @@
-# rust-fma-bench
+# nerv-fma-bench
 
 Multi-threaded Mandelbrot benchmark in Rust using `rayon` and explicit `f64::mul_add` (FMA).
 
@@ -14,8 +14,8 @@ RUSTFLAGS="-C target-cpu=native" cargo run --release
 ## Build
 
 ```bash
-git clone https://github.com/XcrusoX/rust-fma-bench.git
-cd rust-fma-bench
+git clone https://github.com/XcrusoX/nerv-fma-bench.git
+cd nerv-fma-bench
 RUSTFLAGS="-C target-cpu=native" cargo build --release
 ```
 

@@ -44,7 +44,7 @@ fn render_mandelbrot(width: usize, height: usize, max_iter: u32) -> (Vec<u32>, u
 
 fn main() {
     println!(
-        "[MAGI-BENCH] FMA Mandelbrot: {}x{}, max_iter={}, threads={}",
+        "[NERV-BENCH] FMA Mandelbrot: {}x{}, max_iter={}, threads={}",
         WIDTH,
         HEIGHT,
         MAX_ITER,
